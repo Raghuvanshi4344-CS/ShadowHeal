@@ -7,7 +7,7 @@
 [![Redis 7](https://img.shields.io/badge/redis-7--alpine-red.svg?logo=redis)](https://redis.io)
 [![Pydantic v2](https://img.shields.io/badge/pydantic-v2-e92063.svg)](https://docs.pydantic.dev)
 [![Docker Compose](https://img.shields.io/badge/docker--compose-ready-2496ed.svg?logo=docker)](https://www.docker.com/)
-[![Tests](https://img.shields.io/badge/tests-55%20passed-brightgreen.svg)]()
+[![Tests](https://img.shields.io/badge/tests-72%20passed-brightgreen.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
